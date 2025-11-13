@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="AppMain" nsURI="com.bosch.nevonex.AppMain" nsPrefix="AppMain">
+  <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+    <details key="isApp" value="true"/>
+    <details key="appVersion" value="8.5.0.202510310549"/>
+    <details key="appName" value="working"/>
+    <details key="Provider" value="ImplementProvider:implement,GPS_TCProvider:gps_tc,TCOperationsProvider:tcoperations"/>
+    <details key="AppControllerName" value="WorkingSkeleton"/>
+    <details key="hasUserControls" value="true"/>
+    <details key="UDInputListeners" value="shapeFileCords:AbsolutePosition:-1"/>
+    <details key="Timer" value="1000"/>
+    <details key="isCustomUI" value="false"/>
+    <details key="PlatformServices" value=""/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EClass" name="ApplicationMain">
+    <eOperations name="addProcessTimer">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="This method schedules the controller to be called in particular interval of time."/>
+      </eAnnotations>
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="User Controls Listener for Input Widgets."/>
+      </eAnnotations>
+    </eOperations>
+    <eOperations name="addUserControlsListener"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="workingSkeleton" eType="#//WorkingSkeleton"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ApplicationInputData">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="implementProvider" eType="ecore:EClass ../com.bosch.fsp.working/working.ecore#//implement/ImplementProvider"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="gPS_TCProvider" eType="ecore:EClass ../com.bosch.fsp.working/working.ecore#//gps_tc/GPS_TCProvider"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="tCOperationsProvider" eType="ecore:EClass ../com.bosch.fsp.working/working.ecore#//tcoperations/TCOperationsProvider"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="IController" abstract="true" interface="true"/>
+  <eClassifiers xsi:type="ecore:EClass" name="WorkingSkeleton" eSuperTypes="#//ApplicationInputData #//IController">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="AppController" value="true"/>
+      <details key="AppControllerProviders" value="implement,gPS_TC,tCOperations"/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FeatureManagerListener">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="workingSkeleton" eType="#//WorkingSkeleton"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="MachineConnectListener">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="workingSkeleton" eType="#//WorkingSkeleton"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="IgnitionStateListener">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="workingSkeleton" eType="#//WorkingSkeleton"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="UserControlInputListener">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="UDInputListeners" value="shapeFileCords:AbsolutePosition:-1"/>
+    </eAnnotations>
+    <eOperations name="handleShapeFileCordsChanged">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="For handling ShapeFileCords Widget Changes."/>
+        <details key="widgetName" value="ShapeFileCords"/>
+      </eAnnotations>
+      <eParameters name="oldValue" upperBound="-1" eType="ecore:EClass ../com.bosch.fsp.working/working.ecore#//common/AbsolutePosition"/>
+      <eParameters name="newValue" upperBound="-1" eType="ecore:EClass ../com.bosch.fsp.working/working.ecore#//common/AbsolutePosition"/>
+    </eOperations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="workingSkeleton" eType="#//WorkingSkeleton"/>
+  </eClassifiers>
+</ecore:EPackage>

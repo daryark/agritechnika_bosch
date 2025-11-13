@@ -1,0 +1,393 @@
+{"interfaces": [
+  {
+    "Device Element": "GPS_TC",
+    "Description": "Specifies if the active external GPS source is NMEA2000 or NMEA0183",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "GPS_TC",
+    "Parameters": {
+      "Unit": "",
+      "Datatype": "enum"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Read",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "3954",
+    "Name": "Active_TC_GPS_source"
+  },
+  {
+    "Device Element": "GPS_TC",
+    "Description": "Absolute position of GPS sensor.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "GPS_TC",
+    "Parameters": {
+      "Unit": "Lat,Long",
+      "Datatype": "GPS"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Read",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "123",
+    "Name": "PositionofGpsSensor"
+  },
+  {
+    "Device Element": "GPS_TC",
+    "Description": "Gives GPS Quality, Altitude, Position and UTC time in one payload",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "GPS_TC",
+    "Parameters": {
+      "Unit": "",
+      "Datatype": "array"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Read",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "3904",
+    "Name": "TcGpsInfo"
+  },
+  {
+    "Device Element": "Implement->Boom",
+    "Description": "Actual Work State",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "NA",
+      "Datatype": "INT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI141",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "4116",
+    "Name": "ActualWorkState_boom"
+  },
+  {
+    "Device Element": "Implement->Boom",
+    "Description": "X direction offset of a DeviceElement relative to a Device.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "mm",
+      "Datatype": "FLOAT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI134",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "4163",
+    "Name": "boomGeometry_x"
+  },
+  {
+    "Device Element": "Implement->Boom",
+    "Description": "Y direction offset of a DeviceElement relative to a Device.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "mm",
+      "Datatype": "FLOAT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI135",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "4164",
+    "Name": "boomGeometry_y"
+  },
+  {
+    "Device Element": "Implement->Boom",
+    "Description": "Z direction offset of a DeviceElement relative to a Device.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "mm",
+      "Datatype": "FLOAT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI136",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "4165",
+    "Name": "boomGeometry_z"
+  },
+  {
+    "Device Element": "Implement->Boom",
+    "Description": "Actual state of section control",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "NA",
+      "Datatype": "enum"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI160",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "4114",
+    "Name": "SectionControlState_boom"
+  },
+  {
+    "Device Element": "Implement->Boom",
+    "Description": "Number of sections",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "",
+      "Datatype": "INT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Read",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "713",
+    "Name": "sectioncount"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "Actual Seeding Depth of Device Element below soil surface, value increases with depth",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "mm",
+      "Datatype": "INT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI57",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "4171",
+    "Name": "Actual_Seeding_Depth_section"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "Actual Working Length of a Device Element\n",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "",
+      "Datatype": "INT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI226",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "4100",
+    "Name": "Actual_Working_Length_section"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "Actual Section Valve State (On/Off)",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "Boolean",
+      "Datatype": "enum"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI161",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "120",
+    "Name": "ActualSectionValveState"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "Actual Working Width of section\n",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "mm",
+      "Datatype": "DOUBLE"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI67",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "2278",
+    "Name": "ActualSectionWorkingWidth"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "GPS Position of sections without Look ahead.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "Lat,Long",
+      "Datatype": "GPS"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Read",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "119",
+    "Name": "GetPosition"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "Maximum Working Width of each section\n",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": "mm",
+      "Datatype": "FLOAT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI70",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "3477",
+    "Name": "section_workingwidth"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "X direction offset of a section relative to a Device.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": " \tmm ",
+      "Datatype": "FLOAT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI134",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "1659",
+    "Name": "sectiongeometry_x"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "y direction offset of a section relative to a Device.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": " \tmm ",
+      "Datatype": "FLOAT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI135",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "1660",
+    "Name": "sectiongeometry_y"
+  },
+  {
+    "Device Element": "Implement->Boom->Section",
+    "Description": "z direction offset of a section relative to a Device.",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "Implement",
+    "Parameters": {
+      "Unit": " \tmm ",
+      "Datatype": "FLOAT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "DDI136",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "1661",
+    "Name": "sectiongeometry_z"
+  },
+  {
+    "Device Element": "TCOperations",
+    "Description": "Current Status of Task Controller (0 if off 1 if ON)",
+    "Update Rate": "Adhoc/Cyclic",
+    "Device Class": "TCOperations",
+    "Parameters": {
+      "Unit": "n.a.",
+      "Datatype": "INT"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "n.a.",
+    "Access": "Read",
+    "Standard": "ISOBUS",
+    "Machine Variant": "",
+    "ID": "3883",
+    "Name": "GetTCStatus"
+  },
+  {
+    "Device Element": "TCOperations",
+    "Description": "This interface is used for transferring Task files in .tar format from TC/Geosuite Task folder to FEATURE accessible folder (no need to mention the path)\nThe Task files are tarred and copied to FEATURE accessible folder.\n.Copy output files from program workspace to cloud outgoing folder after executing the program",
+    "Update Rate": "Process",
+    "Device Class": "TCOperations",
+    "Parameters": {
+      "Unit": "",
+      "Datatype": "array"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Write",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "3869",
+    "Name": "ReceiveFile"
+  },
+  {
+    "Device Element": "TCOperations",
+    "Description": "TaskID and TaskDesignator of Running Task",
+    "Update Rate": "Adhoc",
+    "Device Class": "TCOperations",
+    "Parameters": {
+      "Unit": "NA",
+      "Datatype": "array"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "NA",
+    "Access": "Read",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "8747",
+    "Name": "RunngTsk"
+  },
+  {
+    "Device Element": "TCOperations",
+    "Description": "This interface is used for transferring Task files in .tar format to Geosuite Task folder (no need to mention the path). The input Task file is untarred and copied to Geosuite Task folder. Copy input files from cloud incoming folder to program workspace to execute a program. Task Files to be sent when TC is in OFF State. Existing Files will be deleted when new Task file is sent.",
+    "Update Rate": "Process",
+    "Device Class": "TCOperations",
+    "Parameters": {
+      "Unit": "",
+      "Datatype": "array"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Write",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "3868",
+    "Name": "SendFile"
+  },
+  {
+    "Device Element": "TCOperations",
+    "Description": "Geosuite feature could be used only if this interface is enabled.\nPayload \u20181\u2019 will start Geosuite. Payload \u20180\u2019 will stop Geosuite\n",
+    "Update Rate": "Process",
+    "Device Class": "TCOperations",
+    "Parameters": {
+      "Unit": "",
+      "Datatype": "BOOLEAN"
+    },
+    "Version": "0.0.1",
+    "Standard DDI": "",
+    "Access": "Write",
+    "Standard": "NEVONEX",
+    "Machine Variant": "",
+    "ID": "3871",
+    "Name": "StartProgram"
+  }
+]}

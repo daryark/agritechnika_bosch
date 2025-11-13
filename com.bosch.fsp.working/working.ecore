@@ -1,0 +1,997 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="nevonex" nsURI="www.bosch.com/nevonex" nsPrefix="nevonex">
+  <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+    <details key="version" value="8.4.18"/>
+  </eAnnotations>
+  <eSubpackages name="common" nsURI="www.bosch.com/fsp/common" nsPrefix="common">
+    <eClassifiers xsi:type="ecore:EClass" name="AbsolutePosition">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="altitude" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="latitude" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="longitude" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="TopicObject">
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="index" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"
+          defaultValueLiteral="0"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EEnum" name="PlatformServicesEnum"/>
+    <eClassifiers xsi:type="ecore:EEnum" name="ConnectionTypeEnum">
+      <eLiterals name="WIFI" literal="WIFI"/>
+      <eLiterals name="SATELLITE" value="1" literal="SATELLITE"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EEnum" name="HMIServicesEnum"/>
+    <eClassifiers xsi:type="ecore:EEnum" name="ProviderEnum">
+      <eLiterals name="GPS_TCProvider" literal="GPS_TCProvider"/>
+      <eLiterals name="ImplementProvider" value="1" literal="ImplementProvider"/>
+      <eLiterals name="TCOperationsProvider" value="2" literal="TCOperationsProvider"/>
+    </eClassifiers>
+  </eSubpackages>
+  <eSubpackages name="fcb" nsURI="www.bosch.com/fsp/fcb" nsPrefix="fcb">
+    <eClassifiers xsi:type="ecore:EClass" name="ConnectionFactory" eSuperTypes="#//fcb/MqttCallback #//fcb/MqttCallbackExtended">
+      <eOperations name="messageArrived">
+        <eParameters name="topic" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="message" eType="#//fcb/MqttMessage"/>
+      </eOperations>
+      <eOperations name="deliveryComplete">
+        <eParameters name="token" eType="#//fcb/IMqttDeliveryToken"/>
+      </eOperations>
+      <eOperations name="connectionLost">
+        <eParameters name="cause" eType="#//fcb/Throwable"/>
+      </eOperations>
+      <eOperations name="initConnectionFactory" eExceptions="#//exception/CommunicationException"/>
+      <eOperations name="getTopicElement" eType="#//common/TopicObject">
+        <eParameters name="provider" eType="#//types/IMachineProvider"/>
+        <eParameters name="topic" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="elementPath" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+      <eOperations name="connectComplete">
+        <eParameters name="reconnect" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+        <eParameters name="serverURL" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+      <eOperations name="terminateConnectionFactory" eExceptions="#//exception/NevonexException"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="client" eType="#//fcb/MqttAsyncClient"
+          transient="true"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="topicMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="payloadMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="prefixMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="machinePathMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="providers" upperBound="-1"
+          eType="#//types/IMachineProvider"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="PublishConnectionFactory" eSuperTypes="#//fcb/MqttCallback #//fcb/MqttCallbackExtended">
+      <eOperations name="messageArrived">
+        <eParameters name="topic" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="message" eType="#//fcb/MqttMessage"/>
+      </eOperations>
+      <eOperations name="deliveryComplete">
+        <eParameters name="token" eType="#//fcb/IMqttDeliveryToken"/>
+      </eOperations>
+      <eOperations name="connectionLost">
+        <eParameters name="cause" eType="#//fcb/Throwable"/>
+      </eOperations>
+      <eOperations name="initConnectionFactory" eExceptions="#//exception/CommunicationException"/>
+      <eOperations name="getTopicElement" eType="#//common/TopicObject">
+        <eParameters name="provider" eType="#//types/IMachineProvider"/>
+        <eParameters name="topic" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="elementPath" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+      <eOperations name="connectComplete">
+        <eParameters name="reconnect" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+        <eParameters name="serverURL" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+      <eOperations name="terminateConnectionFactory" eExceptions="#//exception/NevonexException"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="client" eType="#//fcb/MqttAsyncClient"
+          transient="true"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="topicMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="payloadMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="prefixMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="machinePathMap" transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        </eGenericType>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="providers" upperBound="-1"
+          eType="#//types/IMachineProvider"/>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="enabledDisabledTopicMap"
+          transient="true">
+        <eGenericType eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EMap">
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EIntegerObject"/>
+          <eTypeArguments eClassifier="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBooleanObject"/>
+        </eGenericType>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="FCALController">
+      <eOperations name="setMachineUpdate" eExceptions="#//exception/MachineReadException">
+        <eParameters name="machine" eType="#//common/TopicObject"/>
+        <eParameters name="attribute" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="payload" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EJavaObject"/>
+        <eParameters name="details" eType="#//types/InterfaceDetails"/>
+        <eParameters name="timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong"/>
+      </eOperations>
+      <eOperations name="publish" eExceptions="#//exception/MachineWriteException #//exception/CommunicationException #//exception/InterfaceDisabledException">
+        <eParameters name="interfaceKey" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="interfaceName" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="payloadValue" upperBound="-1" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EObject"/>
+        <eParameters name="subscriber" eType="#//fcb/SubscriberEnum"/>
+      </eOperations>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="MqttCallback" instanceClassName="org.eclipse.paho.client.mqttv3.MqttCallback"
+        abstract="true" interface="true"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MqttMessage" instanceClassName="org.eclipse.paho.client.mqttv3.MqttMessage"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="IMqttDeliveryToken" instanceClassName="org.eclipse.paho.client.mqttv3.IMqttDeliveryToken"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="Throwable" instanceClassName="java.lang.Throwable"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MqttAsyncClient" instanceClassName="org.eclipse.paho.client.mqttv3.MqttAsyncClient"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EEnum" name="SubscriberEnum">
+      <eLiterals name="FIL"/>
+      <eLiterals name="FGF" value="1"/>
+      <eLiterals name="ALL" value="2"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EDataType" name="Number" instanceClassName="java.lang.Number"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="NumberArray" instanceClassName="java.lang.Number[]"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EClass" name="MqttCallbackExtended" instanceClassName="org.eclipse.paho.client.mqttv3.MqttCallbackExtended"
+        abstract="true" interface="true"/>
+  </eSubpackages>
+  <eSubpackages name="types" nsURI="www.bosch.com/fsp/types" nsPrefix="types">
+    <eClassifiers xsi:type="ecore:EClass" name="ArrayType" abstract="true" interface="true">
+      <eOperations name="getFeatureNames" eType="#//types/StringArray"/>
+      <eOperations name="setArrayFeature" eExceptions="#//exception/MachineReadException">
+        <eParameters name="index" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+        <eParameters name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EJavaObject"/>
+      </eOperations>
+      <eOperations name="getArrayValues" eType="#//types/ObjectArray"/>
+      <eOperations name="setArrayFeature" eExceptions="#//exception/MachineInitException">
+        <eParameters name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EDataType" name="Date" instanceClassName="java.util.Date"/>
+    <eClassifiers xsi:type="ecore:EClass" name="PropertyChange" abstract="true" interface="true">
+      <eOperations name="addPropertyChangeListener">
+        <eParameters name="listener" eType="#//types/PropertyChangeListener"/>
+      </eOperations>
+      <eOperations name="removePropertyChangeListener">
+        <eParameters name="listener" eType="#//types/PropertyChangeListener"/>
+      </eOperations>
+      <eOperations name="notifyPropertyChange">
+        <eParameters name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+        <eParameters name="oldValue" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EJavaObject"/>
+        <eParameters name="newValue" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EJavaObject"/>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="listeners" upperBound="-1"
+          eType="#//types/PropertyChangeListener" transient="true"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="IMachineProvider" instanceClassName="com.bosch.fsp.runtime.feature.IMachineProvider"
+        abstract="true" interface="true">
+      <eOperations name="createMachines" eExceptions="#//exception/MachineInitException">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="It creates model elements for machine elements and initializes static content."/>
+        </eAnnotations>
+        <eParameters name="stream" eType="#//fcal/InputStream"/>
+      </eOperations>
+      <eOperations name="constructChildTypes">
+        <eParameters name="parent" eType="#//fcal/Node"/>
+        <eParameters name="parentObj" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EObject"/>
+        <eParameters name="path" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+      <eOperations name="initMachineProvider" eExceptions="#//exception/MachineInitException">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Initializes CAN_Environment_Amasense Provider object. "/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="startMachineProvider" eExceptions="#//exception/MachineInitException"/>
+      <eOperations name="getTopicElement" eType="#//common/TopicObject">
+        <eParameters name="index" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+      <eOperations name="onConnectionStatusChange">
+        <eParameters name="machine" eType="#//types/IMachine"/>
+        <eParameters name="info" eType="#//types/MachineConnectionInfo"/>
+      </eOperations>
+      <eOperations name="stopMachineProvider" eExceptions="#//exception/NevonexException"/>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="controller" eType="#//fcb/FCALController">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Controller class contains model behavior logic for communications to othe layers using messaging mechanism. "/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EDataType" name="PropertyChangeListener" instanceClassName="java.beans.PropertyChangeListener"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="StringArray" instanceClassName="java.lang.String[]"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="ObjectArray" instanceClassName="java.lang.Object[]"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="File" instanceClassName="java.io.File"/>
+    <eClassifiers xsi:type="ecore:EClass" name="IMachine" instanceClassName="com.bosch.fsp.runtime.feature.IMachine"
+        abstract="true" interface="true"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MachineConnectionInfo" instanceClassName="com.bosch.fsp.runtime.feature.MachineConnectionInfo"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="InterfaceDetails" instanceClassName="com.bosch.fsp.platform.InterfaceDetails"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="IntArray" instanceClassName="int[]"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="FloatArray" instanceClassName="float[]"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="DoubleArray" instanceClassName="double[]"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="LongArray" instanceClassName="long[]"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="BooleanArray" instanceClassName="boolean[]"
+        serializable="false"/>
+  </eSubpackages>
+  <eSubpackages name="fcal" nsURI="www.bosch.com/fsp/fcal" nsPrefix="fcal">
+    <eClassifiers xsi:type="ecore:EDataType" name="InputStream" instanceClassName="java.io.InputStream"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="JsonArray" instanceClassName="com.google.gson.JsonArray"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="Node" instanceClassName="org.w3c.dom.Node"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EEnum" name="TcGpsSource">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Gives information about the external GPS Source Selected from TC"/>
+      </eAnnotations>
+      <eLiterals name="kNoActiveGps" literal="kNoActiveGps"/>
+      <eLiterals name="kNmea2000" value="1" literal="kNmea2000"/>
+      <eLiterals name="kNmea0183" value="2" literal="kNmea0183"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EEnum" name="SectionControlState">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Specifies the actual state of section control. The value definitions are: Byte 1 (bitfield) Bit 0-1: 00 = manual/off, 01 = auto/on, 10 = error indicator, 11 = undefined/not installed. Bits 2-7: reserved, set to 0. Bytes 2-4: reserved, set to 0. The DDI shall support the On Change trigger so that the TC is able to get informed when the value gets changed by the Working Set Master. The TC shall active this trigger when using the DDI. See attachment for more information"/>
+      </eAnnotations>
+      <eLiterals name="kUndefined" value="3" literal="kUndefined"/>
+      <eLiterals name="kOff" literal="kOff"/>
+      <eLiterals name="kOn" value="1" literal="kOn"/>
+      <eLiterals name="kError" value="2" literal="kError"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EEnum" name="ActualWorkState">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Actual Work State, 2 bits defined as 00=disabled/off, 01=enabled/on, 10=error, 11=undefined/not installed"/>
+      </eAnnotations>
+      <eLiterals name="kMasterOff" value="4" literal="kMasterOff"/>
+      <eLiterals name="kDisabled" literal="kDisabled"/>
+      <eLiterals name="kEnabled" value="1" literal="kEnabled"/>
+      <eLiterals name="kError" value="2" literal="kError"/>
+      <eLiterals name="kUndefined" value="3" literal="kUndefined"/>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="GPS_INFO_R" eSuperTypes="#//types/ArrayType">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="This Structure provides GPS signal quality"/>
+        <details key="arrayfeatures" value="latitude,longitude,altitude,positionTime,hDOP,pDOP,numberOfSattelites"/>
+      </eAnnotations>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="latitude" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="longitude" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="altitude" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="positionTime" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="hDOP" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="pDOP" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="numberOfSattelites" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"
+          defaultValueLiteral="0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="FILE_TRANSFER_OPERATION_W" eSuperTypes="#//types/ArrayType">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Provide identifier for each file copy operation and file path"/>
+        <details key="arrayfeatures" value="id,file"/>
+      </eAnnotations>
+      <eOperations name="initialize">
+        <eParameters name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+        <eParameters name="file" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"
+          defaultValueLiteral="0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Write"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="file" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"
+          defaultValueLiteral="">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Write"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="RUNNTSKSTS_R" eSuperTypes="#//types/ArrayType">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Structure to hold running task information in Geo-Suite"/>
+        <details key="arrayfeatures" value="taskID,taskDesignator,deviceUniqueID,fieldBoundary,workedArea,remainingArea"/>
+      </eAnnotations>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="taskID" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"
+          defaultValueLiteral="">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="taskDesignator" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"
+          defaultValueLiteral="">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="deviceUniqueID" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"
+          defaultValueLiteral="">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="fieldBoundary" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="workedArea" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="remainingArea" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="BulkProcessor">
+      <eOperations name="setTCOperationsReceiveFile">
+        <eParameters name="tCOperations" eType="#//tcoperations/TCOperations"/>
+        <eParameters name="receiveFile" eType="#//fcal/FILE_TRANSFER_OPERATION_W"/>
+      </eOperations>
+      <eOperations name="setTCOperationsSendFile">
+        <eParameters name="tCOperations" eType="#//tcoperations/TCOperations"/>
+        <eParameters name="sendFile" eType="#//fcal/FILE_TRANSFER_OPERATION_W"/>
+      </eOperations>
+      <eOperations name="setTCOperationsStartProgram">
+        <eParameters name="tCOperations" eType="#//tcoperations/TCOperations"/>
+        <eParameters name="startProgram" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+      </eOperations>
+      <eOperations name="executeBulkOperations" eExceptions="#//exception/BulkProcessorException"/>
+    </eClassifiers>
+  </eSubpackages>
+  <eSubpackages name="exception" nsURI="www.bosch.com/fsp/exception" nsPrefix="exception">
+    <eClassifiers xsi:type="ecore:EDataType" name="BulkProcessorException" instanceClassName="com.bosch.fsp.runtime.feature.exception.BulkProcessorException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="CloudAccessDeniedException" instanceClassName="com.bosch.fsp.runtime.feature.exception.CloudAccessDeniedException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="CloudBadRequestException" instanceClassName="com.bosch.fsp.runtime.feature.exception.CloudBadRequestException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="CloudBufferLoadedException" instanceClassName="com.bosch.fsp.runtime.feature.exception.CloudBufferLoadedException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="CloudConnectionException" instanceClassName="com.bosch.fsp.runtime.feature.exception.CloudConnectionException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="CloudUnAuthorizedException" instanceClassName="com.bosch.fsp.runtime.feature.exception.CloudUnAuthorizedException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="CommunicationException" instanceClassName="com.bosch.fsp.runtime.feature.exception.CommunicationException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="HMIInputControlException" instanceClassName="com.bosch.fsp.runtime.feature.exception.HMIInputControlException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="HMIMapControlException" instanceClassName="com.bosch.fsp.runtime.feature.exception.HMIMapControlException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="HMIOutputControlException" instanceClassName="com.bosch.fsp.runtime.feature.exception.HMIOutputControlException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MachineElementNotFoundException"
+        instanceClassName="com.bosch.fsp.runtime.feature.exception.MachineElementNotFoundException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MachineInitException" instanceClassName="com.bosch.fsp.runtime.feature.exception.MachineInitException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MachineReadException" instanceClassName="com.bosch.fsp.runtime.feature.exception.MachineReadException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MachineWriteException" instanceClassName="com.bosch.fsp.runtime.feature.exception.MachineWriteException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="MachineDisconnectException" instanceClassName="com.bosch.fsp.runtime.feature.exception.MachineDisconnectException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="FileNotFoundException" instanceClassName="java.io.FileNotFoundException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="IOException" instanceClassName="java.io.IOException"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="PlatformServiceException" instanceClassName="com.bosch.fsp.runtime.feature.exception.PlatformServiceException"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="DiskSizeFullException" instanceClassName="com.bosch.fsp.runtime.feature.exception.DiskSizeFullException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="InterfaceDisabledException" instanceClassName="com.bosch.fsp.runtime.feature.exception.InterfaceDisabledException"
+        serializable="false"/>
+    <eClassifiers xsi:type="ecore:EDataType" name="NevonexException" instanceClassName="com.bosch.fsp.runtime.feature.exception.NevonexException"
+        serializable="false"/>
+  </eSubpackages>
+  <eSubpackages name="gps_tc" nsURI="com.bosch.nevonex.gps_tc" nsPrefix="gps_tc">
+    <eClassifiers xsi:type="ecore:EClass" name="GPS_TC" eSuperTypes="#//common/TopicObject #//types/PropertyChange #//types/IMachine">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="interfaceDetails" value="fek/3954;fek/123;fek/3904;"/>
+        <details key="interfaceDetailsType" value="3954/ENUM_TYPE/Active_TC_GPS_source;123/AbsolutePosition/PositionofGpsSensor;3904/ARRAY_TYPE/TcGpsInfo;"/>
+      </eAnnotations>
+      <eOperations name="getActive_TC_GPS_source_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3954"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isActive_TC_GPS_source_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3954"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getPositionofGpsSensor_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/123"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isPositionofGpsSensor_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/123"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getTcGpsInfo_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3904"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isTcGpsInfo_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3904"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="controller" eType="#//fcb/FCALController">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Controller class contains model behavior logic for communications to othe layers using messaging mechanism. "/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="active_TC_GPS_source"
+          eType="#//fcal/TcGpsSource" defaultValueLiteral="kNoActiveGps">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Specifies if the active external GPS source is NMEA2000 or NMEA0183"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="positionofGpsSensor"
+          eType="#//common/AbsolutePosition">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Absolute position of GPS sensor."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="tcGpsInfo" eType="#//fcal/GPS_INFO_R">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="GPS_TCProvider" eSuperTypes="#//types/PropertyChange #//types/IMachineProvider">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="gPS_TC" eType="#//gps_tc/GPS_TC"
+          containment="true">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Holds gPS_TCs present in the Machine."/>
+          <details key="interfaceDetails" value="fek/3954;fek/123;fek/3904;"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+  </eSubpackages>
+  <eSubpackages name="implement" nsURI="com.bosch.nevonex.implement" nsPrefix="implement">
+    <eClassifiers xsi:type="ecore:EClass" name="Implement" eSuperTypes="#//common/TopicObject #//types/PropertyChange #//types/IMachine">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="interfaceDetails" value=""/>
+        <details key="interfaceDetailsType" value=""/>
+      </eAnnotations>
+      <eOperations name="getBoom" eType="#//implement/Boom" eExceptions="#//exception/MachineElementNotFoundException">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="indexedChild" value="true"/>
+        </eAnnotations>
+        <eParameters name="index" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="controller" eType="#//fcb/FCALController">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Controller class contains model behavior logic for communications to othe layers using messaging mechanism. "/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="booms" upperBound="-1"
+          eType="#//implement/Boom" containment="true">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Holds list of booms present in the Machine."/>
+          <details key="interfaceDetails" value="fek/4116;fek/4163;fek/4164;fek/4165;fek/4114;"/>
+          <details key="subChildInterfaceDetails" value="fek/4171;fek/4100;fek/120;fek/2278;fek/119;fek/3477;fek/1659;fek/1660;fek/1661;"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="ImplementProvider" eSuperTypes="#//types/PropertyChange #//types/IMachineProvider">
+      <eOperations name="getImplement" eType="#//implement/Implement" eExceptions="#//exception/MachineElementNotFoundException">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="indexedChild" value="true"/>
+        </eAnnotations>
+        <eParameters name="index" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="implements" upperBound="-1"
+          eType="#//implement/Implement" containment="true">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Holds list of implements present in the Machine."/>
+          <details key="interfaceDetails" value=""/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Boom" eSuperTypes="#//common/TopicObject #//types/PropertyChange">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="interfaceDetails" value="fek/4116;fek/4163;fek/4164;fek/4165;fek/4114;"/>
+        <details key="interfaceDetailsType" value="4116/INT_TYPE/ActualWorkState_boom;4163/FLOAT_TYPE/boomGeometry_x;4164/FLOAT_TYPE/boomGeometry_y;4165/FLOAT_TYPE/boomGeometry_z;4114/ENUM_TYPE/SectionControlState_boom;"/>
+        <details key="containedIn" value="Implement"/>
+      </eAnnotations>
+      <eOperations name="getActualWorkState_boom_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4116"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isActualWorkState_boom_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4116"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getBoomGeometry_x_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4163"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isBoomGeometry_x_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4163"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getBoomGeometry_y_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4164"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isBoomGeometry_y_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4164"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getBoomGeometry_z_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4165"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isBoomGeometry_z_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4165"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getSectionControlState_boom_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4114"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isSectionControlState_boom_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4114"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getSection" eType="#//implement/Section" eExceptions="#//exception/MachineElementNotFoundException">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="indexedChild" value="true"/>
+        </eAnnotations>
+        <eParameters name="index" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="controller" eType="#//fcb/FCALController">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Controller class contains model behavior logic for communications to othe layers using messaging mechanism. "/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="actualWorkState_boom"
+          eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" defaultValueLiteral="0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Actual Work State"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="boomGeometry_x" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="X direction offset of a DeviceElement relative to a Device."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="boomGeometry_y" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Y direction offset of a DeviceElement relative to a Device."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="boomGeometry_z" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Z direction offset of a DeviceElement relative to a Device."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="sectionControlState_boom"
+          eType="#//fcal/SectionControlState" defaultValueLiteral="kUndefined">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Actual state of section control"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="sectioncount" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"
+          defaultValueLiteral="0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Number of sections"/>
+          <details key="type" value="Static"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="sections" upperBound="-1"
+          eType="#//implement/Section" containment="true">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Holds list of sections present in the Machine."/>
+          <details key="interfaceDetails" value="fek/4171;fek/4100;fek/120;fek/2278;fek/119;fek/3477;fek/1659;fek/1660;fek/1661;"/>
+          <details key="subChildInterfaceDetails" value=""/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="Section" eSuperTypes="#//common/TopicObject #//types/PropertyChange">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="interfaceDetails" value="fek/4171;fek/4100;fek/120;fek/2278;fek/119;fek/3477;fek/1659;fek/1660;fek/1661;"/>
+        <details key="interfaceDetailsType" value="4171/INT_TYPE/Actual_Seeding_Depth_section;4100/INT_TYPE/Actual_Working_Length_section;120/ENUM_TYPE/ActualSectionValveState;2278/DOUBLE_TYPE/ActualSectionWorkingWidth;119/AbsolutePosition/GetPosition;3477/FLOAT_TYPE/section_workingwidth;1659/FLOAT_TYPE/sectiongeometry_x;1660/FLOAT_TYPE/sectiongeometry_y;1661/FLOAT_TYPE/sectiongeometry_z;"/>
+        <details key="containedIn" value="Boom"/>
+      </eAnnotations>
+      <eOperations name="getActual_Seeding_Depth_section_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4171"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isActual_Seeding_Depth_section_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4171"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getActual_Working_Length_section_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4100"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isActual_Working_Length_section_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/4100"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getActualSectionValveState_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/120"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isActualSectionValveState_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/120"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getActualSectionWorkingWidth_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/2278"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isActualSectionWorkingWidth_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/2278"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getGetPosition_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/119"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isGetPosition_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/119"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getSection_workingwidth_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3477"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isSection_workingwidth_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3477"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getSectiongeometry_x_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/1659"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isSectiongeometry_x_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/1659"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getSectiongeometry_y_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/1660"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isSectiongeometry_y_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/1660"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getSectiongeometry_z_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/1661"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isSectiongeometry_z_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/1661"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="controller" eType="#//fcb/FCALController">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Controller class contains model behavior logic for communications to othe layers using messaging mechanism. "/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="actual_Seeding_Depth_section"
+          eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" defaultValueLiteral="0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Actual Seeding Depth of Device Element below soil surface, value increases with depth"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="actual_Working_Length_section"
+          eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" defaultValueLiteral="0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Actual Working Length of a Device Element&#xA;"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="actualSectionValveState"
+          eType="#//fcal/ActualWorkState" defaultValueLiteral="kMasterOff">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Actual Section Valve State (On/Off)"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="actualSectionWorkingWidth"
+          eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble"
+          defaultValueLiteral="0.0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Actual Working Width of section&#xA;"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="getPosition" eType="#//common/AbsolutePosition">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="GPS Position of sections without Look ahead."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="section_workingwidth"
+          eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat" defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Maximum Working Width of each section&#xA;"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="sectiongeometry_x" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="X direction offset of a section relative to a Device."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="sectiongeometry_y" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="y direction offset of a section relative to a Device."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="sectiongeometry_z" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EFloat"
+          defaultValueLiteral="0.0f">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="z direction offset of a section relative to a Device."/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+  </eSubpackages>
+  <eSubpackages name="tcoperations" nsURI="com.bosch.nevonex.tcoperations" nsPrefix="tcoperations">
+    <eClassifiers xsi:type="ecore:EClass" name="TCOperations" eSuperTypes="#//common/TopicObject #//types/PropertyChange #//types/IMachine">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="interfaceDetails" value="fek/3883;fek/8747;"/>
+        <details key="interfaceDetailsType" value="3883/INT_TYPE/GetTCStatus;8747/ARRAY_TYPE/RunngTsk;"/>
+      </eAnnotations>
+      <eOperations name="getGetTCStatus_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3883"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isGetTCStatus_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/3883"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="getRunngTsk_Timestamp" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//ELong">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/8747"/>
+          <details key="documentation" value="Returns the time stamp of the last received value. Check for corresponding is&lt;XYZ>_Valid() method whether value is valid or invalid."/>
+        </eAnnotations>
+      </eOperations>
+      <eOperations name="isRunngTsk_Valid" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="id" value="fek/8747"/>
+          <details key="documentation" value="Returns whether the interface value is valid or not. &#xA;&#xD; true - Valid value is received from the machine. &#xA;&#xD; false - Invalid or null value is received from machine."/>
+        </eAnnotations>
+      </eOperations>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="controller" eType="#//fcb/FCALController">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Controller class contains model behavior logic for communications to othe layers using messaging mechanism. "/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="getTCStatus" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"
+          defaultValueLiteral="0">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Current Status of Task Controller (0 if off 1 if ON)"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="receiveFile" eType="#//fcal/FILE_TRANSFER_OPERATION_W">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Write"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="runngTsk" eType="#//fcal/RUNNTSKSTS_R">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Read"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EReference" name="sendFile" eType="#//fcal/FILE_TRANSFER_OPERATION_W">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Write"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+      <eStructuralFeatures xsi:type="ecore:EAttribute" name="startProgram" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean"
+          defaultValueLiteral="false">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Geosuite feature could be used only if this interface is enabled.&#xA;Payload ‘1’ will start Geosuite. Payload ‘0’ will stop Geosuite&#xA;"/>
+          <details key="type" value="Dynamic"/>
+          <details key="access" value="Write"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+    <eClassifiers xsi:type="ecore:EClass" name="TCOperationsProvider" eSuperTypes="#//types/PropertyChange #//types/IMachineProvider">
+      <eStructuralFeatures xsi:type="ecore:EReference" name="tCOperations" eType="#//tcoperations/TCOperations"
+          containment="true">
+        <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+          <details key="documentation" value="Holds tCOperationss present in the Machine."/>
+          <details key="interfaceDetails" value="fek/3883;fek/8747;"/>
+        </eAnnotations>
+      </eStructuralFeatures>
+    </eClassifiers>
+  </eSubpackages>
+</ecore:EPackage>

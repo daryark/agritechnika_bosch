@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Feature>
+  <Identity>
+    <Brand> </Brand>
+    <LegalEntity> </LegalEntity>
+    <Company> </Company>
+    <ProjectID> </ProjectID>
+    <Name>working</Name>
+    <FeatureType> </FeatureType>
+    <FeatureDate> </FeatureDate>
+    <FeatureID> </FeatureID>
+    <License> </License>
+    <Description> </Description>
+    <Author> </Author>
+    <Version>
+      <Major>1</Major>
+      <Minor>0</Minor>
+      <Patch>0</Patch>
+    </Version>
+  </Identity>
+  <UI>
+    <Type>FGF</Type>
+    <Port>2000</Port>
+    <Context>#!/app</Context>
+    <QRScanner>false</QRScanner>
+    <AndroidAppID> </AndroidAppID>
+    <IOSAppID> </IOSAppID>
+  </UI>
+  <Dependencies>
+    <Interfaces>
+      <Interface isFilDependent="true" opt="false">
+        <Name>Active_TC_GPS_source</Name>
+        <Description>Specifies if the active external GPS source is NMEA2000 or NMEA0183</Description>
+        <Access_Type>In</Access_Type>
+        <Id>3954</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>PositionofGpsSensor</Name>
+        <Description>Absolute position of GPS sensor.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>123</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>TcGpsInfo</Name>
+        <Description>Gives GPS Quality, Altitude, Position and UTC time in one payload</Description>
+        <Access_Type>In</Access_Type>
+        <Id>3904</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>ActualWorkState_boom</Name>
+        <Description>Actual Work State</Description>
+        <Access_Type>In</Access_Type>
+        <Id>4116</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>boomGeometry_x</Name>
+        <Description>X direction offset of a DeviceElement relative to a Device.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>4163</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>boomGeometry_y</Name>
+        <Description>Y direction offset of a DeviceElement relative to a Device.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>4164</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>boomGeometry_z</Name>
+        <Description>Z direction offset of a DeviceElement relative to a Device.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>4165</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>SectionControlState_boom</Name>
+        <Description>Actual state of section control</Description>
+        <Access_Type>In</Access_Type>
+        <Id>4114</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>Actual_Seeding_Depth_section</Name>
+        <Description>Actual Seeding Depth of Device Element below soil surface, value increases with depth</Description>
+        <Access_Type>In</Access_Type>
+        <Id>4171</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="false" opt="false">
+        <Name>Actual_Working_Length_section</Name>
+        <Description>Actual Working Length of a Device Element</Description>
+        <Access_Type>In</Access_Type>
+        <Id>4100</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>ActualSectionValveState</Name>
+        <Description>Actual Section Valve State (On/Off)</Description>
+        <Access_Type>In</Access_Type>
+        <Id>120</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>ActualSectionWorkingWidth</Name>
+        <Description>Actual Working Width of section</Description>
+        <Access_Type>In</Access_Type>
+        <Id>2278</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>GetPosition</Name>
+        <Description>GPS Position of sections without Look ahead.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>119</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>section_workingwidth</Name>
+        <Description>Maximum Working Width of each section</Description>
+        <Access_Type>In</Access_Type>
+        <Id>3477</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>sectiongeometry_x</Name>
+        <Description>X direction offset of a section relative to a Device.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>1659</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>sectiongeometry_y</Name>
+        <Description>y direction offset of a section relative to a Device.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>1660</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>sectiongeometry_z</Name>
+        <Description>z direction offset of a section relative to a Device.</Description>
+        <Access_Type>In</Access_Type>
+        <Id>1661</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>GetTCStatus</Name>
+        <Description>Current Status of Task Controller (0 if off 1 if ON)</Description>
+        <Access_Type>In</Access_Type>
+        <Id>3883</Id>
+        <OperationMode value="1">Cyclic</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>ReceiveFile</Name>
+        <Description>This interface is used for transferring Task files in .tar format from TC/Geosuite Task folder to FEATURE accessible folder (no need to mention the path)The Task files are tarred and copied to FEATURE accessible folder..Copy output files from program workspace to cloud outgoing folder after executing the program</Description>
+        <Access_Type>Out</Access_Type>
+        <Id>3869</Id>
+        <OperationMode value="1">Process</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>RunngTsk</Name>
+        <Description>TaskID and TaskDesignator of Running Task</Description>
+        <Access_Type>In</Access_Type>
+        <Id>8747</Id>
+        <OperationMode value="1">Adhoc</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>SendFile</Name>
+        <Description>This interface is used for transferring Task files in .tar format to Geosuite Task folder (no need to mention the path). The input Task file is untarred and copied to Geosuite Task folder. Copy input files from cloud incoming folder to program workspace to execute a program. Task Files to be sent when TC is in OFF State. Existing Files will be deleted when new Task file is sent.</Description>
+        <Access_Type>Out</Access_Type>
+        <Id>3868</Id>
+        <OperationMode value="1">Process</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+      <Interface isFilDependent="true" opt="false">
+        <Name>StartProgram</Name>
+        <Description>Geosuite feature could be used only if this interface is enabled.Payload ‘1’ will start Geosuite. Payload ‘0’ will stop Geosuite</Description>
+        <Access_Type>Out</Access_Type>
+        <Id>3871</Id>
+        <OperationMode value="1">Process</OperationMode>
+        <Version>0.0.1</Version>
+      </Interface>
+    </Interfaces>
+    <Libraries>
+      <Library>
+        <Name> </Name>
+        <Version> </Version>
+      </Library>
+    </Libraries>
+    <Development_Environment>
+      <FCAL_Runtime_Version>8.4.18</FCAL_Runtime_Version>
+      <FD_Version>8.5.0</FD_Version>
+      <Development_Tools>
+        <Development_Tool>
+          <Name> </Name>
+          <Version> </Version>
+          <TargetCompiler> </TargetCompiler>
+        </Development_Tool>
+      </Development_Tools>
+    </Development_Environment>
+    <External_Libraries>
+      <External_Library>
+        <Name> </Name>
+        <Version>
+          <Major> </Major>
+          <Minor> </Minor>
+          <Patch> </Patch>
+        </Version>
+      </External_Library>
+    </External_Libraries>
+  </Dependencies>
+  <ContainerCharacteristics>
+    <Name> </Name>
+    <ContainerType> </ContainerType>
+    <BasePackage> </BasePackage>
+    <EntryPoint> </EntryPoint>
+    <ExitPoint> </ExitPoint>
+    <AutoStart> </AutoStart>
+    <DataUpload_Support> </DataUpload_Support>
+    <ExternalCloud_API_Support> </ExternalCloud_API_Support>
+    <FGF_Integration_Support> </FGF_Integration_Support>
+    <Version>
+      <Major> </Major>
+      <Minor> </Minor>
+      <Patch> </Patch>
+    </Version>
+  </ContainerCharacteristics>
+  <MachineStatus>
+    <MachineState/>
+    <MachineStateError/>
+  </MachineStatus>
+  <Installation>
+    <Method>Docker</Method>
+    <AutoInstall>true</AutoInstall>
+    <Properties>
+      <HasToBeBuilt>true</HasToBeBuilt>
+      <DockerFile>Dockerfolder</DockerFile>
+      <AutoRun>false</AutoRun>
+      <ImageName> </ImageName>
+      <FileSystemIn>/app/in/</FileSystemIn>
+      <FileSystemOut>/app/out/</FileSystemOut>
+      <Mount> </Mount>
+    </Properties>
+  </Installation>
+  <Resource>
+    <Cpu> </Cpu>
+    <Memory> </Memory>
+    <Space> </Space>
+    <FolderType>M</FolderType>
+  </Resource>
+</Feature>

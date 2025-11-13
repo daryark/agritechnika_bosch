@@ -1,0 +1,995 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:fcal="www.bosch.com/fcal" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_Fa8XwMCSEfCuYLP7KhNEUw" selectedViews="_FcM8AMCSEfCuYLP7KhNEUw" version="15.0.0.202201261500">
+    <semanticResources>working.fgd</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_FcM8AMCSEfCuYLP7KhNEUw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_Fcw8sMCSEfCuYLP7KhNEUw" name="feature.model" repPath="#_FctSUMCSEfCuYLP7KhNEUw" changeId="75632005-570b-42f5-930d-216409021c03">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']"/>
+        <target xmi:type="fcal:Model" href="working.fgd#/"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_FctSUMCSEfCuYLP7KhNEUw">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_Fc44gMCSEfCuYLP7KhNEUw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_Fc44gcCSEfCuYLP7KhNEUw" type="Sirius" element="_FctSUMCSEfCuYLP7KhNEUw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_FgC6MMCSEfCuYLP7KhNEUw" type="2003" element="_FdD3oMCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgGkkMCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgHLoMCSEfCuYLP7KhNEUw" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgHLocCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgHLosCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgC6McCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgC6MsCSEfCuYLP7KhNEUw" x="718" y="20" width="121" height="43"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgHLo8CSEfCuYLP7KhNEUw" type="2003" element="_FdLMYMCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgHLpsCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgHysMCSEfCuYLP7KhNEUw" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgHyscCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgHyssCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgHLpMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgHLpcCSEfCuYLP7KhNEUw" x="192" y="20" width="150" height="43"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgHys8CSEfCuYLP7KhNEUw" type="2003" element="_FdLMY8CSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgHytsCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgHyt8CSEfCuYLP7KhNEUw" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgHyuMCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgHyucCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgHytMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgHytcCSEfCuYLP7KhNEUw" x="183" y="639" width="167" height="43"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgHyusCSEfCuYLP7KhNEUw" type="2003" element="_FdLzccCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgIZwMCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgIZwcCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgPugMCSEfCuYLP7KhNEUw" type="3010" element="_FdXZoMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgPugcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgPugsCSEfCuYLP7KhNEUw" x="4" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgPug8CSEfCuYLP7KhNEUw" type="3010" element="_FeW4IMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgPuhMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgPuhcCSEfCuYLP7KhNEUw" x="51" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgQVkMCSEfCuYLP7KhNEUw" type="3010" element="_FeZUYMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgQVkcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgQVksCSEfCuYLP7KhNEUw" x="117" y="41"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgIZwsCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgIZw8CSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgHyu8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgHyvMCSEfCuYLP7KhNEUw" x="570" y="81" width="417" height="97"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgIZxMCSEfCuYLP7KhNEUw" type="2003" element="_FdLzdMCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgIZx8CSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgKO8MCSEfCuYLP7KhNEUw" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgKO8cCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgKO8sCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgIZxcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgIZxsCSEfCuYLP7KhNEUw" x="225" y="81" width="83" height="43"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgKO88CSEfCuYLP7KhNEUw" type="2003" element="_FdMagcCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgK2AMCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgK2AcCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgQVk8CSEfCuYLP7KhNEUw" type="3010" element="_FecXsMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgQVlMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgQVlcCSEfCuYLP7KhNEUw" x="75" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgQ8oMCSEfCuYLP7KhNEUw" type="3010" element="_Fedl0MCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgQ8ocCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgQ8osCSEfCuYLP7KhNEUw" x="4" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgQ8o8CSEfCuYLP7KhNEUw" type="3010" element="_FeeM4cCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgQ8pMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgQ8pcCSEfCuYLP7KhNEUw" x="65" y="41"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgQ8psCSEfCuYLP7KhNEUw" type="3010" element="_FefbAMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgQ8p8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgQ8qMCSEfCuYLP7KhNEUw" x="13" y="61"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgQ8qcCSEfCuYLP7KhNEUw" type="3010" element="_FegCEcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgQ8qsCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgQ8q8CSEfCuYLP7KhNEUw" x="37" y="81"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgK2AsCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgK2A8CSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgKO9MCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgKO9cCSEfCuYLP7KhNEUw" x="99" y="700" width="335" height="137"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgK2BMCSEfCuYLP7KhNEUw" type="2003" element="_FeieUMCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgLdEMCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgLdEcCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgRjsMCSEfCuYLP7KhNEUw" type="3010" element="_FepMAMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgRjscCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgRjssCSEfCuYLP7KhNEUw" x="113" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgRjs8CSEfCuYLP7KhNEUw" type="3010" element="_Fe8G8cCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgRjtMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgRjtcCSEfCuYLP7KhNEUw" x="119" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgSKwMCSEfCuYLP7KhNEUw" type="3010" element="_Fe9VEcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgSKwcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgSKwsCSEfCuYLP7KhNEUw" x="119" y="41"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgSKw8CSEfCuYLP7KhNEUw" type="3010" element="_Fe-jMMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgSKxMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgSKxcCSEfCuYLP7KhNEUw" x="120" y="61"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgSx0MCSEfCuYLP7KhNEUw" type="3010" element="_FfCNkMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgSx0cCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgSx0sCSEfCuYLP7KhNEUw" x="4" y="81"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgSx08CSEfCuYLP7KhNEUw" type="3010" element="_FfDbscCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgSx1MCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgSx1cCSEfCuYLP7KhNEUw" x="152" y="101"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgLdEsCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgLdE8CSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgK2BcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgK2BsCSEfCuYLP7KhNEUw" x="20" y="142" width="494" height="157"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgLdFMCSEfCuYLP7KhNEUw" type="2003" element="_FejFYcCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgLdF8CSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgMEIMCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgTY4MCSEfCuYLP7KhNEUw" type="3010" element="_FfFQ4MCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgTY4cCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgTY4sCSEfCuYLP7KhNEUw" x="61" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgT_8MCSEfCuYLP7KhNEUw" type="3010" element="_FfJiUMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgT_8cCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgT_8sCSEfCuYLP7KhNEUw" x="59" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgT_88CSEfCuYLP7KhNEUw" type="3010" element="_FfLXgMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgT_9MCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgT_9cCSEfCuYLP7KhNEUw" x="4" y="41"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgT_9sCSEfCuYLP7KhNEUw" type="3010" element="_FfNMsMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgT_98CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgT_-MCSEfCuYLP7KhNEUw" x="50" y="61"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgUnAMCSEfCuYLP7KhNEUw" type="3010" element="_FfReIcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgUnAcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgUnAsCSEfCuYLP7KhNEUw" x="97" y="81"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgUnA8CSEfCuYLP7KhNEUw" type="3010" element="_FfSsQcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgUnBMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgUnBcCSEfCuYLP7KhNEUw" x="80" y="101"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgUnBsCSEfCuYLP7KhNEUw" type="3010" element="_FfT6YMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgUnB8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgUnCMCSEfCuYLP7KhNEUw" x="90" y="121"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgVOEMCSEfCuYLP7KhNEUw" type="3010" element="_FfUhccCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgVOEcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgVOEsCSEfCuYLP7KhNEUw" x="90" y="141"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgVOE8CSEfCuYLP7KhNEUw" type="3010" element="_FfVvkMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgVOFMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgVOFcCSEfCuYLP7KhNEUw" x="91" y="161"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgMEIcCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgMEIsCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgLdFcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgLdFsCSEfCuYLP7KhNEUw" x="44" y="317" width="445" height="217"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgMEI8CSEfCuYLP7KhNEUw" type="2003" element="_FfWWocCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgMrMMCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgMrMcCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgVOFsCSEfCuYLP7KhNEUw" type="3010" element="_FfbPIMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgVOF8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgVOGMCSEfCuYLP7KhNEUw" x="4" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgV1IMCSEfCuYLP7KhNEUw" type="3010" element="_FffgkMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgV1IcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgV1IsCSEfCuYLP7KhNEUw" x="11" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgV1I8CSEfCuYLP7KhNEUw" type="3010" element="_FffgksCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgV1JMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgV1JcCSEfCuYLP7KhNEUw" x="12" y="41"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgMrMsCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgMrM8CSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgMEJMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgMEJcCSEfCuYLP7KhNEUw" x="550" y="612" width="139" height="97"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgNSQMCSEfCuYLP7KhNEUw" type="2003" element="_FfW9ssCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgNSQ8CSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgNSRMCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgV1JsCSEfCuYLP7KhNEUw" type="3010" element="_FfgHoMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgV1J8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgV1KMCSEfCuYLP7KhNEUw" x="22" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgV1KcCSEfCuYLP7KhNEUw" type="3010" element="_FfgusMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgV1KsCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgV1K8CSEfCuYLP7KhNEUw" x="49" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgWcMMCSEfCuYLP7KhNEUw" type="3010" element="_FfgussCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgWcMcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgWcMsCSEfCuYLP7KhNEUw" x="50" y="41"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgWcM8CSEfCuYLP7KhNEUw" type="3010" element="_FfgutMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgWcNMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgWcNcCSEfCuYLP7KhNEUw" x="42" y="61"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgNSRcCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgNSRsCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgNSQcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgNSQsCSEfCuYLP7KhNEUw" x="1080" y="602" width="159" height="117"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgNSR8CSEfCuYLP7KhNEUw" type="2003" element="_FfW9tcCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgN5UMCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgN5UcCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgWcNsCSEfCuYLP7KhNEUw" type="3010" element="_FfhVwcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgWcN8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgWcOMCSEfCuYLP7KhNEUw" x="12" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgY4cMCSEfCuYLP7KhNEUw" type="3010" element="_Ffh80cCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgY4ccCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgY4csCSEfCuYLP7KhNEUw" x="14" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgZfgMCSEfCuYLP7KhNEUw" type="3010" element="_Ffh808CSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgZfgcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgZfgsCSEfCuYLP7KhNEUw" x="17" y="41"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgbUsMCSEfCuYLP7KhNEUw" type="3010" element="_Ffij4cCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgbUscCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgbUssCSEfCuYLP7KhNEUw" x="29" y="61"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgb7wMCSEfCuYLP7KhNEUw" type="3010" element="_Ffij48CSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgb7wcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgb7wsCSEfCuYLP7KhNEUw" x="9" y="81"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgN5UsCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgN5U8CSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgNSSMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgNSScCSEfCuYLP7KhNEUw" x="942" y="592" width="133" height="137"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgN5VMCSEfCuYLP7KhNEUw" type="2003" element="_FfjK8MCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgN5V8CSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgN5WMCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_Fgb7w8CSEfCuYLP7KhNEUw" type="3010" element="_FfncYMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgb7xMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgb7xcCSEfCuYLP7KhNEUw" x="23" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgci0MCSEfCuYLP7KhNEUw" type="3010" element="_FfsU4MCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgci0cCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgci0sCSEfCuYLP7KhNEUw" x="18" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgci08CSEfCuYLP7KhNEUw" type="3010" element="_Ffs78MCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgci1MCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgci1cCSEfCuYLP7KhNEUw" x="25" y="41"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgci1sCSEfCuYLP7KhNEUw" type="3010" element="_Ffs78sCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgci18CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgci2MCSEfCuYLP7KhNEUw" x="7" y="61"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgci2cCSEfCuYLP7KhNEUw" type="3010" element="_FftjAcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgci2sCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgci28CSEfCuYLP7KhNEUw" x="41" y="81"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgdJ4MCSEfCuYLP7KhNEUw" type="3010" element="_FfuKEcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgdJ4cCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgdJ4sCSEfCuYLP7KhNEUw" x="42" y="101"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgdJ48CSEfCuYLP7KhNEUw" type="3010" element="_FfuxIMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgdJ5MCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgdJ5cCSEfCuYLP7KhNEUw" x="4" y="121"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgN5WcCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgN5WsCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgN5VcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgN5VsCSEfCuYLP7KhNEUw" x="412" y="835" width="243" height="177"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgOgYMCSEfCuYLP7KhNEUw" type="2003" element="_FfjK88CSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgOgY8CSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgOgZMCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgdJ5sCSEfCuYLP7KhNEUw" type="3010" element="_FfvYMMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgdJ58CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgdJ6MCSEfCuYLP7KhNEUw" x="55" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FgfmIMCSEfCuYLP7KhNEUw" type="3010" element="_FfvYMsCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FgfmIcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FgfmIsCSEfCuYLP7KhNEUw" x="48" y="21"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgOgZcCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgOgZsCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgOgYcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgOgYsCSEfCuYLP7KhNEUw" x="670" y="622" width="214" height="77"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_FgOgZ8CSEfCuYLP7KhNEUw" type="2003" element="_FfjK9sCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgOgasCSEfCuYLP7KhNEUw" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_FgPHcMCSEfCuYLP7KhNEUw" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_FgfmI8CSEfCuYLP7KhNEUw" type="3010" element="_Ffv_QcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FggNMMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FggNMcCSEfCuYLP7KhNEUw" x="54" y="1"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FggNMsCSEfCuYLP7KhNEUw" type="3010" element="_FfwmUcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FggNM8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FggNNMCSEfCuYLP7KhNEUw" x="23" y="21"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_FggNNcCSEfCuYLP7KhNEUw" type="3010" element="_FfxNYcCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_FggNNsCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_FggNN8CSEfCuYLP7KhNEUw" x="19" y="41"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgg0QMCSEfCuYLP7KhNEUw" type="3010" element="_FfxNY8CSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgg0QcCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgg0QsCSEfCuYLP7KhNEUw" x="6" y="61"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgg0Q8CSEfCuYLP7KhNEUw" type="3010" element="_Ffx0ccCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgg0RMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgg0RcCSEfCuYLP7KhNEUw" x="14" y="81"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_Fgg0RsCSEfCuYLP7KhNEUw" type="3010" element="_FfybgMCSEfCuYLP7KhNEUw">
+              <styles xmi:type="notation:FontStyle" xmi:id="_Fgg0R8CSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Fgg0SMCSEfCuYLP7KhNEUw" x="4" y="101"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_FgPHccCSEfCuYLP7KhNEUw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_FgPHcsCSEfCuYLP7KhNEUw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_FgOgaMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FgOgacCSEfCuYLP7KhNEUw" x="142" y="845" width="249" height="157"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_Fc44gsCSEfCuYLP7KhNEUw"/>
+        <edges xmi:type="notation:Edge" xmi:id="_FgoJAMCSEfCuYLP7KhNEUw" type="4001" element="_FfybgsCSEfCuYLP7KhNEUw" source="_FgC6MMCSEfCuYLP7KhNEUw" target="_FgHyusCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgowEMCSEfCuYLP7KhNEUw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sZMCSEfCuYLP7KhNEUw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_FgpXIMCSEfCuYLP7KhNEUw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sZcCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Fgp-MMCSEfCuYLP7KhNEUw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sZsCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_FgoJAcCSEfCuYLP7KhNEUw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_FgoJAsCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <styles xmi:type="notation:StringValueStyle" xmi:id="_FrsJgMCSEfCuYLP7KhNEUw" name="junctionPoints" stringValue="()"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FgoJA8CSEfCuYLP7KhNEUw" points="[61, 10, -82, -15]$[0, -21, -143, -46]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FgxS8MCSEfCuYLP7KhNEUw" id="(0.5042016806722689,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FgxS8cCSEfCuYLP7KhNEUw" id="(0.5012048192771085,0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Fgx6AMCSEfCuYLP7KhNEUw" type="4001" element="_FfzClMCSEfCuYLP7KhNEUw" source="_FgHLo8CSEfCuYLP7KhNEUw" target="_FgIZxMCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_Fgx6BMCSEfCuYLP7KhNEUw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0FUMCSEfCuYLP7KhNEUw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Fgx6BsCSEfCuYLP7KhNEUw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0FUcCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Fgx6CMCSEfCuYLP7KhNEUw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sYMCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Fgx6AcCSEfCuYLP7KhNEUw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Fgx6AsCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <styles xmi:type="notation:StringValueStyle" xmi:id="_FrsJgcCSEfCuYLP7KhNEUw" name="junctionPoints" stringValue="()"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Fgx6A8CSEfCuYLP7KhNEUw" points="[-34, -21, 0, -21]$[0, -21, 34, -21]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FgyhEMCSEfCuYLP7KhNEUw" id="(0.5,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FgyhEcCSEfCuYLP7KhNEUw" id="(0.5061728395061729,0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_FgyhEsCSEfCuYLP7KhNEUw" type="4001" element="_FfzposCSEfCuYLP7KhNEUw" source="_FgHys8CSEfCuYLP7KhNEUw" target="_FgKO88CSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgzIIMCSEfCuYLP7KhNEUw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sasCSEfCuYLP7KhNEUw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_FgzIIsCSEfCuYLP7KhNEUw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sa8CSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_FgzIJMCSEfCuYLP7KhNEUw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sbMCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_FgyhE8CSEfCuYLP7KhNEUw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_FgyhFMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <styles xmi:type="notation:StringValueStyle" xmi:id="_FrsJgsCSEfCuYLP7KhNEUw" name="junctionPoints" stringValue="()"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FgyhFcCSEfCuYLP7KhNEUw" points="[38, 22, -41, -23]$[0, -21, -79, -66]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FgzIJsCSEfCuYLP7KhNEUw" id="(0.503030303030303,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FgzIJ8CSEfCuYLP7KhNEUw" id="(0.5015015015015015,0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_FgzvMMCSEfCuYLP7KhNEUw" type="4001" element="_Ff0QsMCSEfCuYLP7KhNEUw" source="_FgIZxMCSEfCuYLP7KhNEUw" target="_FgK2BMCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_FgzvNMCSEfCuYLP7KhNEUw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sZ8CSEfCuYLP7KhNEUw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_FgzvNsCSEfCuYLP7KhNEUw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0saMCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_FgzvOMCSEfCuYLP7KhNEUw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sacCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_FgzvMcCSEfCuYLP7KhNEUw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_FgzvMsCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <styles xmi:type="notation:StringValueStyle" xmi:id="_FrsJg8CSEfCuYLP7KhNEUw" name="junctionPoints" stringValue="()"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FgzvM8CSEfCuYLP7KhNEUw" points="[42, 11, -159, -44]$[0, -21, -201, -76]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Fg0WQMCSEfCuYLP7KhNEUw" id="(0.5061728395061729,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Fg0WQcCSEfCuYLP7KhNEUw" id="(0.5,0.0)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Fg0WQsCSEfCuYLP7KhNEUw" type="4001" element="_Ff0QtcCSEfCuYLP7KhNEUw" source="_FgK2BMCSEfCuYLP7KhNEUw" target="_FgLdFMCSEfCuYLP7KhNEUw">
+          <children xmi:type="notation:Node" xmi:id="_Fg0WRsCSEfCuYLP7KhNEUw" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sYcCSEfCuYLP7KhNEUw" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Fg0WSMCSEfCuYLP7KhNEUw" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sYsCSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Fg0WSsCSEfCuYLP7KhNEUw" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Fr0sY8CSEfCuYLP7KhNEUw" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Fg0WQ8CSEfCuYLP7KhNEUw"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Fg0WRMCSEfCuYLP7KhNEUw" fontName="Fira Sans" fontHeight="12"/>
+          <styles xmi:type="notation:StringValueStyle" xmi:id="_FrsJhMCSEfCuYLP7KhNEUw" name="junctionPoints" stringValue="()"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Fg0WRcCSEfCuYLP7KhNEUw" points="[-25, -76, 0, -106]$[0, -76, 25, -106]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Fg09UMCSEfCuYLP7KhNEUw" id="(0.5,1.0)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Fg09UcCSEfCuYLP7KhNEUw" id="(0.5011286681715575,0.0)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_Ff03wsCSEfCuYLP7KhNEUw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_Ff03w8CSEfCuYLP7KhNEUw"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FdD3oMCSEfCuYLP7KhNEUw" name="GPS_TC provider" outgoingEdges="_FfybgsCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.0"/>
+      <semanticElements xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FdIJEMCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='featureprovider']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='featureprovider']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FdLMYMCSEfCuYLP7KhNEUw" name="Implement provider" outgoingEdges="_FfzClMCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.1"/>
+      <semanticElements xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.1"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FdLMYcCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='featureprovider']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='featureprovider']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FdLMY8CSEfCuYLP7KhNEUw" name="TCOperations provider" outgoingEdges="_FfzposCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.2"/>
+      <semanticElements xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.2"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FdLMZMCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='featureprovider']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='featureprovider']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FdLzccCSEfCuYLP7KhNEUw" name="GPS_TC" incomingEdges="_FfybgsCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:Feature" href="working.fgd#//@providers.0/@features.0"/>
+      <semanticElements xmi:type="fcal:Feature" href="working.fgd#//@providers.0/@features.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FdLzcsCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FdXZoMCSEfCuYLP7KhNEUw" name="Active_TC_GPS_source : TcGpsSource = kNoActiveGps">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.0/@features.0/@attributes.0"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.0/@features.0/@attributes.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FeVC8MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FeW4IMCSEfCuYLP7KhNEUw" name="PositionofGpsSensor : AbsolutePosition">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.0/@features.0/@attributes.1"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.0/@features.0/@attributes.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FeYtUMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FeZUYMCSEfCuYLP7KhNEUw" name="TcGpsInfo : GPS_INFO">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.0/@features.0/@attributes.2"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.0/@features.0/@attributes.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FebJkMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FdLzdMCSEfCuYLP7KhNEUw" name="Implement" outgoingEdges="_Ff0QsMCSEfCuYLP7KhNEUw" incomingEdges="_FfzClMCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:Feature" href="working.fgd#//@providers.1/@features.0"/>
+      <semanticElements xmi:type="fcal:Feature" href="working.fgd#//@providers.1/@features.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FdLzdcCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FdMagcCSEfCuYLP7KhNEUw" name="TCOperations" incomingEdges="_FfzposCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:Feature" href="working.fgd#//@providers.2/@features.0"/>
+      <semanticElements xmi:type="fcal:Feature" href="working.fgd#//@providers.2/@features.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FdMagsCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FecXsMCSEfCuYLP7KhNEUw" name="GetTCStatus : EInt = 0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.0"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Fec-wMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Fedl0MCSEfCuYLP7KhNEUw" name="ReceiveFile : FILE_TRANSFER_OPERATION">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.1"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FeeM4MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/write_obj.gif" labelAlignment="LEFT" labelPosition="node" id="publishStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FeeM4cCSEfCuYLP7KhNEUw" name="RunngTsk : RUNNTSKSTS">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.2"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Feez8MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FefbAMCSEfCuYLP7KhNEUw" name="SendFile : FILE_TRANSFER_OPERATION">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.3"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.3"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FegCEMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/write_obj.gif" labelAlignment="LEFT" labelPosition="node" id="publishStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FegCEcCSEfCuYLP7KhNEUw" name="StartProgram : EBoolean = false">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.4"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.2/@features.0/@attributes.4"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FehQMMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/write_obj.gif" labelAlignment="LEFT" labelPosition="node" id="publishStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']/@conditionnalStyles.0/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='feature']/@subNodeMappings[name='featureAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FeieUMCSEfCuYLP7KhNEUw" name="Boom" outgoingEdges="_Ff0QtcCSEfCuYLP7KhNEUw" incomingEdges="_Ff0QsMCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:Element" href="working.fgd#//@providers.1/@features.0/@elements.0"/>
+      <semanticElements xmi:type="fcal:Element" href="working.fgd#//@providers.1/@features.0/@elements.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FeieUcCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FepMAMCSEfCuYLP7KhNEUw" name="ActualWorkState_boom : EInt = 0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.0"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Fe8G8MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Fe8G8cCSEfCuYLP7KhNEUw" name="boomGeometry_x : EFloat = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.1"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Fe9VEMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Fe9VEcCSEfCuYLP7KhNEUw" name="boomGeometry_y : EFloat = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.2"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Fe98IMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Fe-jMMCSEfCuYLP7KhNEUw" name="boomGeometry_z : EFloat = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.3"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.3"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Fe_xUMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfCNkMCSEfCuYLP7KhNEUw" name="SectionControlState_boom : SectionControlState = kUndefined">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.4"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.4"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfDbsMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfDbscCSEfCuYLP7KhNEUw" name="sectioncount : EInt = 0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.5"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@attributes.5"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfEp0MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FejFYcCSEfCuYLP7KhNEUw" name="Section" incomingEdges="_Ff0QtcCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:Element" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0"/>
+      <semanticElements xmi:type="fcal:Element" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FejFYsCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfFQ4MCSEfCuYLP7KhNEUw" name="Actual_Seeding_Depth_section : EInt = 0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.0"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfI7QMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfJiUMCSEfCuYLP7KhNEUw" name="Actual_Working_Length_section : EInt = 0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.1"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfKwcMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfLXgMCSEfCuYLP7KhNEUw" name="ActualSectionValveState : ActualWorkState = kMasterOff">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.2"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfMloMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfNMsMCSEfCuYLP7KhNEUw" name="ActualSectionWorkingWidth : EDouble = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.3"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.3"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfReIMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfReIcCSEfCuYLP7KhNEUw" name="GetPosition : AbsolutePosition">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.4"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.4"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfSsQMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfSsQcCSEfCuYLP7KhNEUw" name="section_workingwidth : EFloat = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.5"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.5"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfTTUMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfT6YMCSEfCuYLP7KhNEUw" name="sectiongeometry_x : EFloat = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.6"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.6"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfUhcMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfUhccCSEfCuYLP7KhNEUw" name="sectiongeometry_y : EFloat = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.7"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.7"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfVIgMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfVvkMCSEfCuYLP7KhNEUw" name="sectiongeometry_z : EFloat = 0.0">
+        <target xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.8"/>
+        <semanticElements xmi:type="fcal:FeatureAttribute" href="working.fgd#//@providers.1/@features.0/@elements.0/@elements.0/@attributes.8"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfWWoMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/read_obj.gif" labelAlignment="LEFT" labelPosition="node" id="subscribeStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']/@conditionnalStyles.1/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='element']/@subNodeMappings[name='elementAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FfWWocCSEfCuYLP7KhNEUw" name="TcGpsSource">
+      <target xmi:type="fcal:Enum" href="working.fgd#//@enums.0"/>
+      <semanticElements xmi:type="fcal:Enum" href="working.fgd#//@enums.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FfW9sMCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfbPIMCSEfCuYLP7KhNEUw" name="kNoActiveGps">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.0/@enumAttributes.0"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.0/@enumAttributes.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffe5gMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FffgkMCSEfCuYLP7KhNEUw" name="kNmea2000">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.0/@enumAttributes.1"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.0/@enumAttributes.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FffgkcCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FffgksCSEfCuYLP7KhNEUw" name="kNmea0183">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.0/@enumAttributes.2"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.0/@enumAttributes.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Fffgk8CSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FfW9ssCSEfCuYLP7KhNEUw" name="SectionControlState">
+      <target xmi:type="fcal:Enum" href="working.fgd#//@enums.1"/>
+      <semanticElements xmi:type="fcal:Enum" href="working.fgd#//@enums.1"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FfW9s8CSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfgHoMCSEfCuYLP7KhNEUw" name="kUndefined">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.0"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfgHocCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfgusMCSEfCuYLP7KhNEUw" name="kOff">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.1"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfguscCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfgussCSEfCuYLP7KhNEUw" name="kOn">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.2"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffgus8CSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfgutMCSEfCuYLP7KhNEUw" name="kError">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.3"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.1/@enumAttributes.3"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfhVwMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FfW9tcCSEfCuYLP7KhNEUw" name="ActualWorkState">
+      <target xmi:type="fcal:Enum" href="working.fgd#//@enums.2"/>
+      <semanticElements xmi:type="fcal:Enum" href="working.fgd#//@enums.2"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FfW9tsCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfhVwcCSEfCuYLP7KhNEUw" name="kMasterOff">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.0"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffh80MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffh80cCSEfCuYLP7KhNEUw" name="kDisabled">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.1"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffh80sCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffh808CSEfCuYLP7KhNEUw" name="kEnabled">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.2"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffij4MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffij4cCSEfCuYLP7KhNEUw" name="kError">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.3"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.3"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffij4sCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffij48CSEfCuYLP7KhNEUw" name="kUndefined">
+        <target xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.4"/>
+        <semanticElements xmi:type="fcal:EnumAttribute" href="working.fgd#//@enums.2/@enumAttributes.4"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffij5MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='enum']/@subNodeMappings[name='enumAttribute']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FfjK8MCSEfCuYLP7KhNEUw" name="GPS_INFO">
+      <target xmi:type="fcal:Array" href="working.fgd#//@arrays.0"/>
+      <semanticElements xmi:type="fcal:Array" href="working.fgd#//@arrays.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FfjK8cCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfncYMCSEfCuYLP7KhNEUw" name="Latitude : EDouble=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.0"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffrt0MCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfsU4MCSEfCuYLP7KhNEUw" name="Longitude : EDouble=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.1"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfsU4cCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffs78MCSEfCuYLP7KhNEUw" name="Altitude : EDouble=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.2"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffs78cCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffs78sCSEfCuYLP7KhNEUw" name="PositionTime : EDouble=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.3"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.3"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FftjAMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FftjAcCSEfCuYLP7KhNEUw" name="HDOP : EFloat=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.4"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.4"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfuKEMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfuKEcCSEfCuYLP7KhNEUw" name="PDOP : EFloat=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.5"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.5"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfuKEsCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfuxIMCSEfCuYLP7KhNEUw" name="NumberOfSattelites : EInt=0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.6"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.0/@arrayLiterals.6"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfuxIcCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FfjK88CSEfCuYLP7KhNEUw" name="FILE_TRANSFER_OPERATION">
+      <target xmi:type="fcal:Array" href="working.fgd#//@arrays.1"/>
+      <semanticElements xmi:type="fcal:Array" href="working.fgd#//@arrays.1"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FfjK9MCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfvYMMCSEfCuYLP7KhNEUw" name="id : EInt=0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.1/@arrayLiterals.0"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.1/@arrayLiterals.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfvYMcCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfvYMsCSEfCuYLP7KhNEUw" name="file : EString">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.1/@arrayLiterals.1"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.1/@arrayLiterals.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffv_QMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_FfjK9sCSEfCuYLP7KhNEUw" name="RUNNTSKSTS">
+      <target xmi:type="fcal:Array" href="working.fgd#//@arrays.2"/>
+      <semanticElements xmi:type="fcal:Array" href="working.fgd#//@arrays.2"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_FfjyAMCSEfCuYLP7KhNEUw" labelSize="12" showIcon="false" borderSize="1" borderSizeComputationExpression="1" foregroundColor="204,242,166">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffv_QcCSEfCuYLP7KhNEUw" name="TaskID : EString">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.0"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.0"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfwmUMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfwmUcCSEfCuYLP7KhNEUw" name="TaskDesignator : EString">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.1"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.1"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfxNYMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfxNYcCSEfCuYLP7KhNEUw" name="deviceUniqueID : EString">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.2"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.2"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfxNYsCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfxNY8CSEfCuYLP7KhNEUw" name="fieldBoundary : EDouble=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.3"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.3"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffx0cMCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_Ffx0ccCSEfCuYLP7KhNEUw" name="workedArea : EDouble=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.4"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.4"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_Ffx0csCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_FfybgMCSEfCuYLP7KhNEUw" name="remainingArea : EDouble=0.0">
+        <target xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.5"/>
+        <semanticElements xmi:type="fcal:ArrayLiteral" href="working.fgd#//@arrays.2/@arrayLiterals.5"/>
+        <ownedStyle xmi:type="diagram:CustomStyle" uid="_FfybgcCSEfCuYLP7KhNEUw" labelSize="12" iconPath="/com.bosch.fsp.images.epl/icons/cat-enum-literal.gif" labelAlignment="LEFT" labelPosition="node" id="enumStyle">
+          <description xmi:type="style:CustomStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@containerMappings[name='array']/@subNodeMappings[name='arrayLiteral']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_FfybgsCSEfCuYLP7KhNEUw" sourceNode="_FdD3oMCSEfCuYLP7KhNEUw" targetNode="_FdLzccCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_FfzCkMCSEfCuYLP7KhNEUw" size="2">
+        <customFeatures>routingStyle</customFeatures>
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureprovider.edge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_FfzCkcCSEfCuYLP7KhNEUw" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureprovider.edge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_FfzClMCSEfCuYLP7KhNEUw" sourceNode="_FdLMYMCSEfCuYLP7KhNEUw" targetNode="_FdLzdMCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_FfzClcCSEfCuYLP7KhNEUw" size="2">
+        <customFeatures>routingStyle</customFeatures>
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureprovider.edge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_FfzClsCSEfCuYLP7KhNEUw" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureprovider.edge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_FfzposCSEfCuYLP7KhNEUw" sourceNode="_FdLMY8CSEfCuYLP7KhNEUw" targetNode="_FdMagcCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:FeatureProvider" href="working.fgd#//@providers.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Ffzpo8CSEfCuYLP7KhNEUw" size="2">
+        <customFeatures>routingStyle</customFeatures>
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureprovider.edge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_FfzppMCSEfCuYLP7KhNEUw" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureprovider.edge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Ff0QsMCSEfCuYLP7KhNEUw" sourceNode="_FdLzdMCSEfCuYLP7KhNEUw" targetNode="_FeieUMCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:Feature" href="working.fgd#//@providers.1/@features.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Ff0QscCSEfCuYLP7KhNEUw" size="2">
+        <customFeatures>routingStyle</customFeatures>
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureelement.edge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Ff0QssCSEfCuYLP7KhNEUw" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='featureelement.edge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Ff0QtcCSEfCuYLP7KhNEUw" sourceNode="_FeieUMCSEfCuYLP7KhNEUw" targetNode="_FejFYcCSEfCuYLP7KhNEUw">
+      <target xmi:type="fcal:Element" href="working.fgd#//@providers.1/@features.0/@elements.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Ff0QtsCSEfCuYLP7KhNEUw" size="2">
+        <customFeatures>routingStyle</customFeatures>
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='element.edge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Ff0Qt8CSEfCuYLP7KhNEUw" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer/@edgeMappings[name='element.edge']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_FcugcMCSEfCuYLP7KhNEUw"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/com.bosch.fsp.feature.model.ui/description/fcal.odesign#//@ownedViewpoints[name='feature.model']/@ownedRepresentations[name='feature.model']/@defaultLayer"/>
+    <target xmi:type="fcal:Model" href="working.fgd#/"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

@@ -1,0 +1,3 @@
+GPS_TC_Provider=com.bosch.nevonex.gps_tc.impl.GPS_TCProvider
+Implement_Provider=com.bosch.nevonex.implement.impl.ImplementProvider
+TCOperations_Provider=com.bosch.nevonex.tcoperations.impl.TCOperationsProvider
